@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bastin's Store</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0 20px;
+            background-color: #3cf7e4;
+            color: #333;
+        }
+
+        h1 {
+            text-align: center;
+            margin-top: 30px;
+            color: #222;
+        }
+
+        hr {
+            margin: 20px 0;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: #444;
+        }
+
+        .products {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .product {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 15px;
+            width: calc(25% - 20px);
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+            text-align: center;
+        }
+
+        .product img {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+        }
+
+        .product-name {
+            margin-top: 10px;
+            font-size: 1.1em;
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            .product {
+                width: calc(50% - 20px);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .product {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome to Bastin's Store</h1>
+    <hr>
+    <h2>NEW Arrivals</h2>
+
+    <div class="products">
+        <div class="product">
+            <img src="https://calcetto.in/cdn/shop/files/PIX_2910_74e3cb77-2875-4c07-822d-a17fb460cb83.jpg?v=1744200106&width=1500" alt="Shoe 1">
+            <div class="product-name">Classic Running Shoe</div>
+        </div>
+        <div class="product">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Air_Jordan_1_Banned.jpg" alt="Shoe 2">
+            <div class="product-name">High-Top Sneakers</div>
+        </div>
+        <div class="product">
+            <img src="https://imagescdn.louisphilippe.com/img/app/product/3/39620727-19754690.jpg?auto=format&w=390" alt="Shoe 3">
+            <div class="product-name">Leather Loafers</div>
+        </div>
+        <div class="product">
+            <img src="https://fausto.in/cdn/shop/files/FSTKI-698WHITE_MoodShot_1_400x.jpg?v=1716306331" alt="Shoe 4">
+            <div class="product-name">Stylish Slip-Ons</div>
+        </div>
+    </div>
+
+</body>
+</html>
